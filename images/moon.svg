@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 140 140" shape-rendering="crispEdges">
+  <title>Иллюстрация к учебной карточке</title>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#162133"/><stop offset="1" stop-color="#537392"/></linearGradient><pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h1v1H0z" fill="#14101d" opacity=".22"/></pattern></defs>
+  <path fill="url(#sky)" d="M0 0h140v140H0z"/>
+  <path fill="#f1e9be" d="M97 28h16v3h4v4h3v16h-3v4h-4v3H97v-3h-4v-4h-3V35h3v-4h4z"/>
+  <path fill="#fff3c8" opacity=".7" d="M12 19h2v2h-2zm17 29h2v2h-2zm25-17h1v1h-1zm14 13h2v2h-2zm58-19h2v2h-2zm-49-6h1v1h-1z"/>
+  <path fill="#344962" d="M0 83h10v-6h7v-8h8v-8h9v8h9v7h7v7h12v-8h10v-7h10v-6h8v6h7v7h8v7h11v-4h7v-7h9v-4h8v44H0z"/>
+  <path fill="#162133" opacity=".82" d="M0 93h21v-4h18v-5h10v5h12v5h14v-5h20v7h18v-5h27v49H0z"/>
+  <path fill="#31273c" d="M0 104h140v36H0z"/><path fill="#676074" d="M0 110h140v3H0zm0 20h140v3H0z"/>
+  <path fill="#edc87e" d="M10 122h20v2H10zm34 0h20v2H44zm34 0h20v2H78zm34 0h20v2h-20z"/>
+  <path fill="#160f1d" d="M30 116h77v3H30z"/><path fill="#221d2a" d="M34 88h50v4h9v4h7v8h5v11H32V96h2z"/>
+  <path fill="#f3b54a" d="M37 91h46v4h9v5h6v7h4v4H35V96h2z"/><path fill="#e47745" d="M35 105h63v5H35z"/>
+  <path fill="#f8e0a9" d="M40 93h40v2H40zm46 2h7v2h-7z"/><path fill="#3c596a" d="M42 96h16v8H42zm19 0h17v8H61zm21 0h9v4h5v4H82z"/>
+  <path fill="#afdcde" d="M44 97h12v2H44zm19 0h13v2H63zm21 0h6v2h-6z"/><path fill="#ffebbc" d="M98 107h4v2h-4z"/>
+  <path fill="#1b1721" d="M44 108h9v2h2v7h-2v2h-9v-2h-2v-7h2zm39 0h9v2h2v7h-2v2h-9v-2h-2v-7h2z"/>
+  <path fill="#b9a2a4" d="M46 111h5v5h-5zm39 0h5v5h-5z"/><path d="M0 0h140v140H0z" fill="url(#dots)"/>
+  </svg>
